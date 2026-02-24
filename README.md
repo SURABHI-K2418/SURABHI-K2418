@@ -1,16 +1,15 @@
-## Hi there 👋
+ Hi 👋 I'm SURABHI-K  
 
-<!--
-**SURABHI-K2418/SURABHI-K2418** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI & Data Science Student  
+💻 Interested in Python, Machine Learning & Django  
+📊 Certified in Power BI & Google Analytics - SimplyLearn 
 
-Here are some ideas to get you started:
+🚀 Skills  
+- Python  
+- Machine Learning  
+- Django  
+- Power BI  
+- Google Analytics  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Connect with me  
+- LinkedIn: (www.linkedin.com/in/surabhi-k-6530073b0)
